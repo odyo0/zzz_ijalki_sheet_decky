@@ -1,0 +1,11 @@
+{
+  "name": "ZZZ Setting Sheet",
+  "author": "odyo0",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["zzz", "zenless zone zero", "guide"],
+    "description": "젠레스 존 제로 세팅 시트를 에이전트별로 스팀덱에서 바로 확인합니다.",
+    "image": ""
+  }
+}
